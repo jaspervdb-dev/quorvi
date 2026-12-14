@@ -8,9 +8,9 @@ This will also be what I publish, on the app stores, etc.
 
 | Part | Path | Tech stack | Description |
 | --- | --- | --- | --- |
-| API | [api/](./api/) | Axum (Rust) | What interfaces between the app and the backend |
+| API | [api/](./api/) | FastAPI (Python) | What interfaces between the app and the backend |
 | App | [app/](./app/) | React Native (TSX) | The app itself, modern with glass |
-| Backend | [backend/](./backend/) | Rust | The backend, interpreting all feeds |
-| Shared | [shared/](./shared/) | - | Shared crates between the API and backend, like the database functions |
+| Backend | [backend/](./backend/) | Python | The backend, interpreting all feeds |
+| Shared | [shared/](./shared/) | Python (primarily) | Shared crates between the API and backend, like the database functions |
 
 > ©︎ jaspervdb
