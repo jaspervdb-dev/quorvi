@@ -1,4 +1,4 @@
-# Quorvi - your public transport companion
+# quorvi - your public transport companion
 
 Quorvi, the fifth and final iteration of the allezvia family, now published under jaspervdb.eu. This version differs from all the previous iteration because my goal is 100% human-written code. 
 
@@ -13,4 +13,4 @@ This will also be what I publish, on the app stores, etc.
 | Backend | [backend/](./backend/) | Rust | The backend, interpreting all feeds |
 | Shared | [shared/](./shared/) | - | Shared crates between the API and backend, like the database functions |
 
--# ©︎ jaspervdb
+> ©︎ jaspervdb
